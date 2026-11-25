@@ -12,6 +12,7 @@
 - Added warning popup to the practice tool, explaining the total time requirement for 500+ score submissions.
 - Custom leaderboards can now be sorted by criteria.
 - The leaderboard replay browser now shows a clear error when no replay exists for the requested player ID.
+- Added new improved 3D camera system.
 
 ### Fixed
 
